@@ -1,0 +1,193 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.nav{
+    padding: 15px;
+    padding-left: 300px;
+    background-color: gainsboro;
+}
+.nav h4{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+.banner {
+    background-image: url(headerbg.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 700px;
+    text-align: center;
+    color: white;
+    padding-bottom: 5px;
+}
+.banner hr{
+    border: none;
+    border-top: 1.5px solid rgb(32, 131, 245);
+    width: 35%;
+    margin: auto;
+    padding-bottom: 30px;
+}
+.banner p{
+    font-family:Arial, Helvetica, sans-serif ;
+    padding-bottom: 60px;
+    word-spacing: 3px;
+
+}
+.banner h1{
+    padding-top: 160px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 120px;
+}
+.banner button{
+    background-color:rgb(113, 174, 245) ;
+    color: white;
+    padding: 10px 10px;
+    font-size:15px ;
+    border-radius: 15px;
+ }
+.banner button:hover{
+    background-color: rgb(32, 131, 245);
+    cursor: pointer;
+}
+.design{
+    background-color:rgb(230, 227, 227);
+    text-align: center;
+    padding: 50px;
+    font-family:Arial, Helvetica, sans-serif ;
+}
+.design h2{
+    padding: 20px;
+    word-spacing: 3px;
+    font-size: 30px;
+} 
+.design p{
+    color: rgb(109, 108, 108);
+    word-spacing: 3px;
+    line-height: 1.5;
+}
+.cards{
+    padding: 50px;
+    justify-content: center;
+    display: flex;
+    text-align: center;
+}
+.card{
+    margin: 5px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+.card img{
+    padding-bottom: 20px;
+}
+.card h3{
+    padding-bottom: 20px;
+    word-spacing: 3px;
+    line-height: 1.5;
+}
+.card p{
+    color: rgb(109, 108, 108);
+    word-spacing: 3px;
+    line-height: 1.5;
+}
+.showcase{
+    background-color: rgb(230, 227, 227);
+    text-align: center;
+     font-family:Arial, Helvetica, sans-serif ;
+     padding: 50px 20px;
+}
+.showcase h2{
+    padding-bottom: 20px;
+    font-size: 30px;
+    word-spacing: 3px;
+}
+.showcase p{
+    color: rgb(109, 108, 108);
+    padding-bottom: 40px;
+    word-spacing: 3px;
+}
+.img{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 30px;
+}
+.stay{
+    background-image:url("contactbg.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    opacity: 0.7;
+}
+.stay *{
+    color: white;
+
+}
+.stay p{
+    font-size: 15px;
+    padding-top: 10px;
+    padding-bottom: 20px;
+}
+.stay h2{
+    padding-top: 80px;
+    font-size: 30px;
+}
+.in button{
+    background: none;
+    border-color: rgb(32, 131, 245);
+    color: white;
+    padding: 10px;
+    padding-left: 45px;
+    padding-right: 45px;
+    margin-left: 200px;
+}
+.in button:hover{
+    background-color: rgb(32, 131, 245);
+    cursor: pointer;
+}
+.in input{
+    background: none;
+    border-color: white;
+    padding: 20px;
+    margin-top: 10px;
+    color: white;
+    padding-right: 300px;
+}
+.in textarea{
+    background: none;
+    border-color: white;
+    padding: 20px;
+    margin-top: 10px;
+    color: white;
+    padding-right: 290px;
+    padding-bottom: 110px;
+} 
+.in.placeholder{
+    color: rgb(250, 248, 248);
+
+}
+.tt{
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.footer{
+    padding: 30px;
+    padding-left: 150px;
+    background-color: rgb(230, 227, 227);
+}
+
+@media (max-width: 600px){
+    .site-footer .footer-inner{
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+}
